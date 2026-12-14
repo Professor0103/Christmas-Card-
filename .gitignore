@@ -1,0 +1,13 @@
+# Design notes
+Documents/
+
+# Raw footage, downloads, and working images
+asset-sources/
+
+# Installed tool packages
+tools/node_modules/
+
+# OS junk
+Thumbs.db
+Desktop.ini
+.DS_Store

@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en-GB" data-view="cover">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>12 days of Hyrax (and extras)</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#F2E8D4">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>
+    (function () {
+      try {
+        var saved = JSON.parse(localStorage.getItem('hyrax-scrapbook:v1') || 'null');
+        if (saved && (saved.coverOpened === true || (saved.opened && saved.opened.length))) {
+          document.documentElement.setAttribute('data-view', 'book');
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <svg class="sprite" aria-hidden="true" focusable="false">
+    <defs>
+      <filter id="pencil" x="-10%" y="-10%" width="120%" height="120%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="1" seed="4" result="grain"/>
+        <feDisplacementMap in="SourceGraphic" in2="grain" scale="1.6" xChannelSelector="R" yChannelSelector="G"/>
+      </filter>
+      <symbol id="i-holly" viewBox="0 0 48 34">
+        <path d="M23.5 19.5c-3.2-5.6-9.4-9.3-16.9-8.8l2.2 2.7-3.9 1.1 3.3 2.2-3.6 2.1 3.9 1.3-1.6 3.2c6.3 1.2 12.5-.2 16.6-3.8z" fill="#3D6A53"/>
+        <path d="M24.5 19.5c2.4-6 8.1-10.4 15.6-10.8l-1.8 3 4 .7-3 2.6 3.8 1.7-3.7 1.7 2 3c-6.1 2-12.5 1.2-16.9-1.9z" fill="#2F5845"/>
+        <path d="M8 13.4c5 .6 10.6 2.8 15.4 6M40 11.5c-5.2 1.2-10.5 3.8-15.5 8" fill="none" stroke="#8DAA97" stroke-width=".7" stroke-linecap="round" opacity=".85"/>
+        <circle cx="21.6" cy="22.6" r="3.1" fill="#9D332F"/>
+        <circle cx="27" cy="23.2" r="3" fill="#A83C36"/>
+        <circle cx="24.2" cy="27.6" r="3.1" fill="#8B2B28"/>
+        <circle cx="20.7" cy="21.6" r=".8" fill="#fff" opacity=".45"/>
+        <circle cx="26.2" cy="22.2" r=".8" fill="#fff" opacity=".45"/>
+      </symbol>
+      <symbol id="i-pencil-arrow" viewBox="0 0 40 20">
+        <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M2 14.5c8.5-6.8 19.6-9.2 32.8-6.2"/>
+          <path d="M29.4 3.6l5.6 4.8-6.4 3.6"/>
+        </g>
+      </symbol>
+      <symbol id="i-arrow-right" viewBox="0 0 24 12">
+        <path d="M1 6h20M16 1.5 21.5 6 16 10.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="i-arrow-left" viewBox="0 0 24 12">
+        <path d="M23 6H3M8 1.5 2.5 6 8 10.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="i-flake" viewBox="-10 -10 20 20">
+        <path d="M0-8.5V8.5M7.36-4.25-7.36 4.25M7.36 4.25-7.36-4.25M-1.84-7.04 0-5.2 1.84-7.04M7.01-1.93 4.5-2.6 5.17-5.11M5.17 5.11 4.5 2.6 7.01 1.93M1.84 7.04 0 5.2-1.84 7.04M-7.01 1.93-4.5 2.6-5.17 5.11M-5.17-5.11-4.5-2.6-7.01-1.93" fill="none" stroke="#29251F" stroke-opacity=".3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M0-8.5V8.5M7.36-4.25-7.36 4.25M7.36 4.25-7.36-4.25M-1.84-7.04 0-5.2 1.84-7.04M7.01-1.93 4.5-2.6 5.17-5.11M5.17 5.11 4.5 2.6 7.01 1.93M1.84 7.04 0 5.2-1.84 7.04M-7.01 1.93-4.5 2.6-5.17 5.11M-5.17-5.11-4.5-2.6-7.01-1.93" fill="none" stroke="#FFFEF8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <div class="scene" id="scene" aria-hidden="true">
+    <img class="scene__moon" src="assets/scene/moon.svg" width="140" height="140" alt="" loading="lazy" decoding="async" fetchpriority="low">
+    <div class="scene__layer scene__layer--far">
+      <div class="scene__pan">
+        <img class="scene__crest" src="assets/scene/far.svg" width="1600" height="360" alt="" decoding="async" fetchpriority="low">
+      </div>
+    </div>
+    <div class="scene__layer scene__layer--mid">
+      <div class="scene__pan">
+        <img class="scene__crest" src="assets/scene/mid.svg" width="1600" height="240" alt="" decoding="async" fetchpriority="low">
+        <span class="prop prop--kopje">
+          <span class="peek peek--hyrax"><img src="assets/scene/hyrax-peek.webp" width="220" height="306" alt="" loading="lazy" decoding="async" fetchpriority="low"></span>
+          <img class="prop__art" src="assets/scene/kopje.svg" width="360" height="230" alt="" loading="lazy" decoding="async" fetchpriority="low">
+          <img class="prop__sitter" src="assets/scene/hyrax.webp" width="300" height="193" alt="" loading="lazy" decoding="async" fetchpriority="low">
+        </span>
+        <span class="prop prop--marmot">
+          <span class="peek peek--marmot"><img src="assets/scene/marmot.webp" width="200" height="306" alt="" loading="lazy" decoding="async" fetchpriority="low"></span>
+          <img class="prop__art" src="assets/scene/mound.svg" width="240" height="90" alt="" loading="lazy" decoding="async" fetchpriority="low">
+        </span>
+      </div>
+    </div>
+    <div class="scene__snow" id="snow"></div>
+    <div class="scene__layer scene__layer--near">
+      <div class="scene__pan">
+        <img class="scene__crest" src="assets/scene/near.svg" width="1600" height="120" alt="" decoding="async" fetchpriority="low">
+        <span class="prop prop--fence">
+          <span class="peek peek--rambo"><img src="assets/scene/rambo.webp" width="240" height="241" alt="" loading="lazy" decoding="async" fetchpriority="low"></span>
+          <img class="prop__art" src="assets/scene/fence.svg" width="420" height="160" alt="" loading="lazy" decoding="async" fetchpriority="low">
+        </span>
+      </div>
+    </div>
+  </div>
+
+  <h1 class="visually-hidden">12 days of Hyrax (and extras)</h1>
+
+  <header class="toolbar">
+    <button type="button" class="link-button toolbar__close" id="close-book">Close book</button>
+    <button type="button" class="sound-toggle" data-sound-toggle></button>
+  </header>
+
+  <main class="stage">
+    <div class="book" id="book">
+      <span class="book__board" aria-hidden="true"></span>
+      <span class="book__ribbon" aria-hidden="true"></span>
+
+      <div class="book__pages" id="pages">
+        <div class="page page--left paper paper--left" id="page-left"></div>
+        <div class="page page--right paper paper--right" id="page-right"></div>
+      </div>
+
+      <div class="book__cover" id="cover">
+        <div class="cover-face cover-face--front">
+          <span class="cover__spine" aria-hidden="true"></span>
+          <span class="cover__corner cover__corner--top" aria-hidden="true"></span>
+          <span class="cover__corner cover__corner--bottom" aria-hidden="true"></span>
+          <span class="cover__rules" aria-hidden="true"></span>
+          <img class="cover__fleuron cover__fleuron--tl" src="assets/cover/fleuron-tl.svg" width="100" height="100" alt="">
+          <img class="cover__fleuron cover__fleuron--tr" src="assets/cover/fleuron-tr.svg" width="100" height="100" alt="">
+          <img class="cover__fleuron cover__fleuron--bl" src="assets/cover/fleuron-bl.svg" width="100" height="100" alt="">
+          <img class="cover__fleuron cover__fleuron--br" src="assets/cover/fleuron-br.svg" width="100" height="100" alt="">
+          <div class="cover__content">
+            <p class="book__title">
+              <span class="title-a">12 days of</span>
+              <span class="title-b">Hyrax</span>
+              <span class="title-c">(and extras)</span>
+            </p>
+            <img class="cover__rule" src="assets/cover/rule.svg" width="240" height="20" alt="">
+            <p class="book__subtitle" data-cover-subtitle hidden></p>
+            <figure class="book__photo">
+              <span class="book__photo-window">
+                <img src="assets/photos/cover-hyrax-in-tree.webp" width="640" height="720" alt="A rock hyrax peering out from between the leaves of a tree">
+              </span>
+              <img class="book__photo-frame" src="assets/cover/cameo.svg" width="220" height="290" alt="">
+            </figure>
+            <p class="book__inscription" data-cover-inscription hidden></p>
+          </div>
+        </div>
+        <div class="cover-face cover-face--inside" aria-hidden="true">
+          <span class="endpaper"></span>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="controls">
+    <div class="controls__cover">
+      <button type="button" class="open-tab" id="open-scrapbook">
+        Open scrapbook
+        <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-pencil-arrow"/></svg>
+      </button>
+    </div>
+    <nav class="controls__book" aria-label="Pages">
+      <button type="button" class="btn page-btn page-btn--prev" id="nav-prev"></button>
+      <div class="contents-wrap">
+        <button type="button" class="contents-toggle" id="contents-toggle" aria-expanded="false" aria-controls="contents"></button>
+        <div class="contents" id="contents">
+          <ol class="contents__days" id="contents-days"></ol>
+          <ol class="contents__extras" id="contents-extras"></ol>
+        </div>
+      </div>
+      <button type="button" class="btn page-btn page-btn--next" id="nav-next"></button>
+    </nav>
+    <p class="status" data-status></p>
+  </footer>
+
+  <p class="visually-hidden" aria-live="polite" id="announcer"></p>
+
+  <noscript>
+    <p class="noscript">This scrapbook needs JavaScript to turn its pages.</p>
+  </noscript>
+
+  <script src="js/content.js" defer></script>
+  <script src="js/credits.js" defer></script>
+  <script src="js/progress.js" defer></script>
+  <script src="js/incidents.js" defer></script>
+  <script src="js/sound.js" defer></script>
+  <script src="js/scene.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
